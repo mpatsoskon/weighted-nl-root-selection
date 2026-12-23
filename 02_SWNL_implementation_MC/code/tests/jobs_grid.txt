@@ -1,0 +1,9 @@
+main_kernel n=1260 w=kernel rho=0.25 ratios=0.5,1,1.2,1.5,1.9,2.1,2.5,3 reps=200 exact=10
+n630_kernel n=630 w=kernel rho=0.25 ratios=0.5,1,1.5,1.9,2.5,3 reps=200 exact=10 --maxim
+main_ewma n=1260 w=ewma rho=0.25 ratios=1,1.5,2.5,3 reps=200 exact=10
+n630_ewma n=630 w=ewma rho=0.25 ratios=1,1.9,3 reps=100 exact=5 --maxim
+cont_kernel n=1260 w=kernel rho=0.25 spec=cont ratios=0.5,1,1.5,1.9,2.5 reps=100 exact=5
+t5_kernel n=1260 w=kernel rho=0.25 dist=t5 ratios=0.5,1,1.5,1.9,2.5 reps=100 exact=5
+rho15_kernel n=1260 w=kernel rho=0.15 ratios=0.5,1,1.5,1.9,2.5 reps=100 exact=5
+rho10_kernel n=1260 w=kernel rho=0.1 ratios=0.5,1,1.5,1.9,2.5 reps=100 exact=5
+rho50_kernel n=1260 w=kernel rho=0.5 ratios=0.5,1,1.5 reps=100 exact=5

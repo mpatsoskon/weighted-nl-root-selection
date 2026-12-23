@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+02_SWNL_implementation_MC/external/
+04_writing_submission/paper/tables/

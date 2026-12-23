@@ -1,0 +1,7 @@
+# env "wesper": Python 3.12.14, for 05_root_note/code/wesper_conv.py only
+# plus the WeSpeR code: https://github.com/nlcvbo/WeSpeR at commit 1df4890cd2f21951d36988f4f16d84f4eff442e0,
+# cloned into 02_SWNL_implementation_MC/external/WeSpeR
+numpy==2.3.3
+scipy==1.16.2
+pandas==3.1.2
+torch==2.8.0
